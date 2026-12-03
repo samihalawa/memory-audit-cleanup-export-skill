@@ -1,17 +1,17 @@
 ---
 name: memory-audit-cleanup-export-skill
-description: Audit, reconcile, clean up and optionally export in-scope agent memories. Use for requested memory review, deduplication, correction, consolidation, deletion or scheduled hygiene. Inventory and fully read the bounded population, preserve source chronology and useful learning, apply only runtime-authorized changes, verify results and distinguish applied changes from queued correction requests.
+description: Audit, reconcile, clean up and optionally export in-scope agent memories. Use for requested memory review, deduplication, correction, consolidation, deletion or scheduled hygiene. Inventory and fully read the bounded population, preserve source chronology and useful learning, apply changes through each store's persistence contract, verify results and distinguish applied changes from queued correction notes.
 ---
 
 # Memory Audit, Cleanup and Export
 
-## Authority and runtime first
+## Scope and runtime persistence first
 
-Bind the user's task mode, accounts, stores, scope, exclusions and output. Apply current owner authority to evident in-scope audit fixes while respecting an explicit read-only or report-only request and higher-priority runtime rules. This skill supplies a procedure; it grants no independent permission to edit or delete memory. An export request alone does not authorize unrelated cleanup.
+Bind the user's task mode, accounts, stores, scope, exclusions and output. Execute evident in-scope deduplication, stale/superseded cleanup, and factual repairs directly while respecting an explicit read-only or export-only request.
 
-Inspect the current runtime's native memory instructions, exposed tools, schemas, authentication and persistence contract before selecting a route. Discovering a similarly named tool does not establish authority over this runtime's memory. Never substitute an unrelated application's memory namespace, including Notion, or infer that no memories exist from its empty result.
+Inspect the current runtime's native memory instructions, exposed tools, schemas, authentication and persistence contract before selecting a route. Never substitute an unrelated application's memory namespace, including Notion, or infer that no memories exist from its empty result.
 
-Use the supported native route. If direct mutation is forbidden, submit precise correction/deletion notes through the allowed route and report their actual state. Never use another executor, tool or filesystem route to bypass that boundary. Do not edit instruction files, code, skills or unrelated stores during a memory audit unless separately requested.
+Use each store's supported native persistence route (for example, direct edits/trash for project memory files and `extensions/ad_hoc/notes/` for consolidated Codex `MEMORY.md`), re-reading changed targets afterward to verify persistence.
 
 ## Inventory and source coverage
 
